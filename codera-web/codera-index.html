@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Radio</title>
+<link rel="stylesheet" href="codera-style.css" />
+</head>
+<body>
+  <div id="wrap" class="wrap hidden">
+    <div class="radio" id="radio">
+      <div class="antenna"></div>
+      <div class="grip"></div>
+      <div class="knob" id="knob"><span id="knobLabel">ON</span><i></i></div>
+      <div class="rails"></div>
+      <div class="shell">
+        <div class="lcd" id="lcd">
+          <div class="lcd__main">
+            <input id="freq" class="lcd__freq" inputmode="decimal" maxlength="5" spellcheck="false" autocomplete="off" />
+            <span class="lcd__unit">MHZ</span>
+          </div>
+          <div class="lcd__foot">
+            <span class="lcd__flag" id="flag"></span>
+            <span class="lcd__vol">
+              <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="lcd__sign">&minus;</span>
+            <span class="lcd__bar"><i id="volBar"></i></span>
+            <span class="lcd__sign">+</span>
+            <span class="lcd__pct" id="volPct">100%</span>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="ok" class="btn btn-ok">OK</button>
+          <button id="mute" class="btn btn-mute">
+            <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 10l4 4M20 10l-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <span id="brand" class="brand">CODERA DEV RADIO</span>
+        </div>
+        <div class="grille"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <span class="measure" id="measure"></span>
+  </div>
+<script src="codera-app.js"></script>
+</body>
+</html>
